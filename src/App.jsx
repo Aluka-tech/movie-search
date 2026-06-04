@@ -2,8 +2,7 @@ import { useState } from 'react'
 import MovieCard from './MovieCard'
 import './App.css'
 
-const API_KEY = '3db01d9ea1e2fc65bbb751688ebcd4d1'
-
+const API_KEY = import.meta.env.VITE_API_KEY
 function App() {
   const [query, setQuery] = useState('')
   const [movies, setMovies] = useState([])
